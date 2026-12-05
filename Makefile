@@ -8,7 +8,7 @@ AR = ar
 CC = gcc
 CXX = g++
 CFLAGS = -std=c99 -pedantic -Wall
-CXXFLAGS = -std=c++17 -pedantic -DTERMBOX -DSCI_LEXER -I../include -I../src -Itermbox_next/src -Wall
+CXXFLAGS = -std=c++20 -pedantic -DTERMBOX -DSCI_LEXER -I../include -I../src -Itermbox_next/src -Wall
 ifdef DEBUG
   CXXFLAGS += -DDEBUG -g
 else
